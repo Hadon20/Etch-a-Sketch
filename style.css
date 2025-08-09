@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    width: 32rem;
+    height: 32rem;
+    border: 0.25rem solid black;
+    flex-wrap: wrap;
+}
+
+.pixel {
+    width: 2rem;
+    height: 2rem;
+    border: 0.01rem solid black;
+    box-sizing: border-box;
+    flex: 0 0 2rem;
+    transition: border 0.1s;
+}
+
+.pixel:hover {
+    border: 0.25rem solid black
+}

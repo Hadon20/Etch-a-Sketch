@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Etch-a-Sketch</title>
+</head>
+
+<body>
+    <h1>Etch-a-Sketch</h1>
+    <div class="container"></div>
+    <button class="new-grid-button">New Board</button>
+    <div id="prompt" class="prompt-overlay">
+        <div class="prompt-window">
+            <p>Choose the grid size</p>
+            <button data-choice="16">16x16</button>
+            <button data-choice="32">32x32</button>
+            <button data-choice="64">64x64</button>
+            <button data-choice="128">128x128</button>
+        </div>
+    </div>
+    <script type="module" src="src/main.ts"></script>
+</body>
+
+</html>
